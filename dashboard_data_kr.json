@@ -1,255 +1,255 @@
 {
-    "date": "2026-10-31",
+    "date": "2026-12-31",
     "regime": {
         "status": "Stagflation",
-        "rate_z": 2.05,
-        "cpi_z": 0.88
+        "rate_z": 1.01,
+        "cpi_z": 0.87
     },
     "weights": {
-        "VALUE": 0.3797587319492597,
+        "VALUE": 0.6258274616844273,
         "MOM": -0.0,
-        "LOWVOL": 0.6202412680507403,
+        "LOWVOL": 0.3741725383155727,
         "QUALITY": 0.0
     },
     "portfolio": [
         {
             "ticker": "279570",
             "sector": "Financial Services",
-            "price": 5090.0,
+            "price": 5220.0,
             "weight": 0.025
         },
         {
             "ticker": "032640",
             "sector": "Communication Services",
-            "price": 14230.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "415640",
-            "sector": "Financial Services",
-            "price": 10040.0,
+            "price": 14200.0,
             "weight": 0.025
         },
         {
             "ticker": "030000",
             "sector": "Communication Services",
-            "price": 18380.0,
+            "price": 19800.0,
             "weight": 0.025
         },
         {
-            "ticker": "026960",
-            "sector": "Consumer Defensive",
-            "price": 28450.0,
+            "ticker": "415640",
+            "sector": "Financial Services",
+            "price": 9970.0,
             "weight": 0.025
         },
         {
             "ticker": "001800",
             "sector": "Consumer Defensive",
-            "price": 23100.0,
+            "price": 21600.0,
             "weight": 0.025
         },
         {
-            "ticker": "020560",
-            "sector": "Industrials",
-            "price": 7080.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "035250",
-            "sector": "Consumer Cyclical",
-            "price": 13820.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "003690",
-            "sector": "Financial Services",
-            "price": 13960.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "011200",
-            "sector": "Industrials",
-            "price": 23350.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "302440",
-            "sector": "Healthcare",
-            "price": 32750.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "462870",
-            "sector": "Communication Services",
-            "price": 29450.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "251270",
-            "sector": "Communication Services",
-            "price": 33750.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "006040",
-            "sector": "Consumer Defensive",
-            "price": 34500.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "088980",
-            "sector": "Unknown",
-            "price": 9620.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "028670",
-            "sector": "Industrials",
-            "price": 5830.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "024110",
-            "sector": "Financial Services",
-            "price": 19380.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "002790",
+            "ticker": "026960",
             "sector": "Consumer Defensive",
             "price": 25400.0,
             "weight": 0.025
         },
         {
-            "ticker": "395400",
-            "sector": "Real Estate",
-            "price": 5250.0,
+            "ticker": "020560",
+            "sector": "Industrials",
+            "price": 8440.0,
             "weight": 0.025
         },
         {
-            "ticker": "323410",
-            "sector": "Financial Services",
-            "price": 19920.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "030200",
+            "ticker": "462870",
             "sector": "Communication Services",
-            "price": 46300.0,
+            "price": 26700.0,
             "weight": 0.025
         },
         {
-            "ticker": "000100",
+            "ticker": "011200",
+            "sector": "Industrials",
+            "price": 22950.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "028670",
+            "sector": "Industrials",
+            "price": 5190.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "035250",
+            "sector": "Consumer Cyclical",
+            "price": 13760.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "251270",
+            "sector": "Communication Services",
+            "price": 30600.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "003690",
+            "sector": "Financial Services",
+            "price": 11860.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "006040",
+            "sector": "Consumer Defensive",
+            "price": 31950.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "302440",
             "sector": "Healthcare",
-            "price": 75100.0,
+            "price": 39650.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "006120",
+            "sector": "Energy",
+            "price": 67700.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "002790",
+            "sector": "Consumer Defensive",
+            "price": 28950.0,
             "weight": 0.025
         },
         {
             "ticker": "294870",
             "sector": "Industrials",
-            "price": 24150.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "007070",
-            "sector": "Consumer Cyclical",
-            "price": 22600.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "035720",
-            "sector": "Communication Services",
-            "price": 29450.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "138930",
-            "sector": "Financial Services",
-            "price": 13230.0,
+            "price": 23400.0,
             "weight": 0.025
         },
         {
             "ticker": "004990",
             "sector": "Consumer Defensive",
-            "price": 21550.0,
+            "price": 22350.0,
             "weight": 0.025
         },
         {
-            "ticker": "003490",
-            "sector": "Industrials",
-            "price": 26550.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "031210",
+            "ticker": "024110",
             "sector": "Financial Services",
-            "price": 43100.0,
+            "price": 18950.0,
             "weight": 0.025
         },
         {
-            "ticker": "139130",
-            "sector": "Financial Services",
-            "price": 15770.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "051600",
-            "sector": "Industrials",
-            "price": 41150.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "029780",
-            "sector": "Financial Services",
-            "price": 42450.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "081660",
+            "ticker": "007070",
             "sector": "Consumer Cyclical",
-            "price": 37450.0,
+            "price": 20800.0,
             "weight": 0.025
         },
         {
-            "ticker": "015760",
-            "sector": "Utilities",
-            "price": 28600.0,
+            "ticker": "138930",
+            "sector": "Financial Services",
+            "price": 12920.0,
             "weight": 0.025
         },
         {
-            "ticker": "012630",
-            "sector": "Industrials",
-            "price": 20850.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "008930",
+            "ticker": "000100",
             "sector": "Healthcare",
-            "price": 43100.0,
+            "price": 80900.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "088980",
+            "sector": "Unknown",
+            "price": 9720.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "088350",
+            "sector": "Financial Services",
+            "price": 3855.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "034220",
+            "sector": "Technology",
+            "price": 6830.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "035720",
+            "sector": "Communication Services",
+            "price": 31000.0,
             "weight": 0.025
         },
         {
             "ticker": "010140",
             "sector": "Industrials",
-            "price": 15880.0,
+            "price": 16130.0,
             "weight": 0.025
         },
         {
-            "ticker": "139480",
-            "sector": "Consumer Defensive",
-            "price": 69100.0,
-            "weight": 0.025
-        },
-        {
-            "ticker": "175330",
+            "ticker": "139130",
             "sector": "Financial Services",
-            "price": 25900.0,
+            "price": 15980.0,
             "weight": 0.025
         },
         {
-            "ticker": "326030",
+            "ticker": "000240",
+            "sector": "Consumer Cyclical",
+            "price": 19200.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "395400",
+            "sector": "Real Estate",
+            "price": 4885.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "073240",
+            "sector": "Consumer Cyclical",
+            "price": 4930.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "323410",
+            "sector": "Financial Services",
+            "price": 23200.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "030200",
+            "sector": "Communication Services",
+            "price": 43600.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "018880",
+            "sector": "Consumer Cyclical",
+            "price": 3440.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "036460",
+            "sector": "Utilities",
+            "price": 36450.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "051600",
+            "sector": "Industrials",
+            "price": 35000.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "003490",
+            "sector": "Industrials",
+            "price": 31200.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "008930",
             "sector": "Healthcare",
-            "price": 77700.0,
+            "price": 61300.0,
+            "weight": 0.025
+        },
+        {
+            "ticker": "001120",
+            "sector": "Industrials",
+            "price": 33450.0,
             "weight": 0.025
         }
     ]
